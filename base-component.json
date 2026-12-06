@@ -5,8 +5,6 @@
       "name": "Wine Mono 10.0.0",
       "type": "installer",
       "url": "https://dl.winehq.org/wine/wine-mono/10.0.0/wine-mono-10.0.0-x86.msi",
-      "sha256": "",
-      "size": 0,
       "args": "/qn",
       "hidden": true
     },
@@ -15,8 +13,6 @@
       "name": "Wine Gecko 2.47.4 (32-bit)",
       "type": "installer",
       "url": "https://dl.winehq.org/wine/wine-gecko/2.47.4/wine-gecko-2.47.4-x86.msi",
-      "sha256": "",
-      "size": 0,
       "args": "/qn",
       "hidden": true
     },
@@ -25,8 +21,6 @@
       "name": "Wine Gecko 2.47.4 (64-bit)",
       "type": "installer",
       "url": "https://dl.winehq.org/wine/wine-gecko/2.47.4/wine-gecko-2.47.4-x86_64.msi",
-      "sha256": "",
-      "size": 0,
       "args": "/qn",
       "hidden": true
     },
@@ -35,13 +29,11 @@
       "name": "Visual C++ Runtimes 2005-2022",
       "type": "extract",
       "url": "https://github.com/Alion989/WEmuAPI/releases/download/Base-Components-API/visual-c-runtimes-2005-2022.tar.xz",
-      "sha256": "",
       "size": 89371760,
       "dest": "drive_c/wemu_vcredist",
       "run": "install_all.bat",
       "fexPreset": "Turbo",
-      "boxPreset": "Balance",
-      "hidden": false
+      "boxPreset": "Compatibility"
     }
   ]
 }

@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Alion989/WEmu/main/logo2.png" width="150" alt="WEmu logo">
+<img src="https://raw.githubusercontent.com/Alion989/WEmu/main/_logo.png" width="150" alt="WEmu logo">
 
 # WEmu
 

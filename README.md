@@ -45,9 +45,15 @@ container with its own settings.
 ## Requirements
 
 - Android 9 or newer, 64-bit (ARM64) device
-- A GPU with Vulkan support (Adreno recommended)
+- A GPU with Vulkan support (Adreno Only)
 - Several GB of free storage for the rootfs and containers
+- 
+## Screenshots
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/Alion989/WEmu/main/1.jpg" width="48%" alt="WEmu screenshot 1">
+<img src="https://raw.githubusercontent.com/Alion989/WEmu/main/2.jpg" width="48%" alt="WEmu screenshot 2">
+</div>
 
 ## Special Thanks
 

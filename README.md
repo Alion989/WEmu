@@ -47,7 +47,8 @@ container with its own settings.
 - Android 9 or newer, 64-bit (ARM64) device
 - A GPU with Vulkan support (Adreno Only)
 - Several GB of free storage for the rootfs and containers
-- 
+
+  
 ## Screenshots
 
 <div align="center">

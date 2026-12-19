@@ -14,7 +14,7 @@
 
 ## About
 
-WEmu is a Windows runner for Android in the spirit of Winlator. It runs `.exe` files on your phone
+WEmu is a Windows runner for Android. It runs `.exe` files on your phone
 through **Wine** with **Box64 / FEXCore / WowBox64** translation, and gives every game its own
 container with its own settings.
 

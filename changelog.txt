@@ -1,0 +1,8 @@
+0.16-b1077
+• On-screen buttons can show icons from an icon library, with size, and the button shape can be None
+• Icons screen: add icons by file name, delete with confirmation; profiles carry their icons on export and import
+• Vibration rewritten: gamepad, device or both, Samsung stop fix
+• Swap red and blue is off by default and follows the game's switch only
+• Games are stored one per file, with a backup copy, so the list cannot be lost
+• "No Wine selected" message instead of creating a container without Wine
+• New Changelog tab

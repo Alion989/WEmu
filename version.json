@@ -1,8 +1,8 @@
 {
   "app": {
-    "code": 45,
-    "version": "0.17-0450 - NEW CONTAINER SYSTEM. Back up your game saves first (Save Manager) and keep your game files outside the app: the update may remove containers and prefixes",
-    "url": "https://github.com/Alion989/WEmu/releases/download/0.17-0450/WEmu-0.17-0450.apk",
+    "code": 50,
+    "version": "0.18-2345",
+    "url": "https://github.com/Alion989/WEmu/releases/download/0.18-2345/WEmu-0.18-2345.apk",
     "sha256": "",
     "size": 0
   },
